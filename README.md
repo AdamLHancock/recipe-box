@@ -20,6 +20,7 @@ See [docs/design.md](docs/design.md) for the full design.
 | `npm run build` | Builds the site into the `_site/` folder. |
 | `npm test` | Runs the tests. |
 | `npm run new -- <slug>` | Makes the file `recipes/<slug>.md` from the recipe template. |
+| `npm run add` | Asks for each part of a recipe and writes the file `recipes/<slug>.md`. |
 
 ## Run the site on your computer
 
@@ -49,6 +50,23 @@ The GitHub Actions build also runs the tests. If a test fails, the site does not
 8. Commit the file and push it to `main`.
 
 CAUTION: `npm run new` does not write over a file that exists. Use a new slug for each recipe.
+
+## Add a recipe with questions
+
+1. Open a terminal in the repository folder.
+2. Type `npm run add`.
+3. Type the title. Press Enter to accept the suggested slug, or type a different slug.
+4. Type the tags, servings, prep time, cook time and source. Press Enter to skip a field.
+5. Type a group name, or press Enter for a recipe without groups.
+6. Type the qty, unit, item and note for each ingredient. Press Enter to skip a field. The item is required.
+7. Press Enter on all four ingredient questions to end the group.
+8. If you use groups, type the next group name. Press Enter to go to the steps.
+9. Type each step. Press Enter on an empty step to go to the notes.
+10. Type each note line. Press Enter on an empty line to write the file.
+11. Type `npm start` and make sure that the recipe page is correct.
+12. Commit the file and push it to `main`.
+
+NOTE: If you stop the script before the last step, it does not write a file.
 
 ## Add a recipe in the GitHub web editor
 
@@ -136,6 +154,9 @@ Units are free text. Use these units when they apply:
 | `src/` | Page templates, search script and CSS. |
 | `templates/recipe.md` | The recipe template. Keep it the same as the template in this README. |
 | `scripts/new-recipe.js` | The `npm run new` command. |
+| `scripts/add-recipe.js` | The `npm run add` command. |
+| `lib/recipe-file.js` | Writes recipe data as the text of a recipe file. |
+| `lib/slug.js` | Holds the slug rule: lowercase letters, numbers and hyphens. |
 | `test/` | The tests for `npm test`. |
 | `eleventy.config.js` | Eleventy settings, with the `/recipe-box/` path prefix. |
 | `.github/workflows/pages.yml` | Tests, builds and deploys the site on each push to `main`. |

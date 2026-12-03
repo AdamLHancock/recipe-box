@@ -157,6 +157,8 @@ This method is fast for some hundred recipes. If spelling errors become a proble
 7. Make sure that the recipe page is correct.
 8. Commit the file and push it to `main`.
 
+As an alternative to steps 2 to 5, type `npm run add`. The script asks for each part of the recipe and writes the file.
+
 ### 6.2 Add a recipe in the GitHub web editor
 
 1. Open the repository on GitHub.
