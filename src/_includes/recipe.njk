@@ -1,0 +1,32 @@
+---
+layout: base.njk
+---
+<article>
+  <h1>{{ title }}</h1>
+
+  <ul class="details">
+    {% if servings %}<li>Servings: {{ servings }}</li>{% endif %}
+    {% if prep %}<li>Prep: {{ prep }}</li>{% endif %}
+    {% if cook %}<li>Cook: {{ cook }}</li>{% endif %}
+    {% if source %}<li>Source: {{ source }}</li>{% endif %}
+  </ul>
+
+  {% if tags %}
+  <p class="tags">
+    {% for tag in tags %}<a href="{{ ('/tags/' ~ (tag | slugify) ~ '/') | url }}">{{ tag }}</a> {% endfor %}
+  </p>
+  {% endif %}
+
+  <h2>Ingredients</h2>
+  {% for group in ingredients | groupIngredients %}
+    {% if group.name %}<h3>{{ group.name }}</h3>{% endif %}
+    <ul class="ingredients">
+      {% for i in group.items %}
+      <li>{{ [i.qty, i.unit, i.item] | select | join(" ") }}{% if i.note %}, {{ i.note }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+
+  <h2>Steps</h2>
+  {{ content | safe }}
+</article>
