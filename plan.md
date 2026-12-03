@@ -63,6 +63,8 @@ Each module has one responsibility. Other code calls the module and does not cop
 
 Do the steps in sequence. Each step has a check. Do not start the next step until the check passes.
 
+After the check passes, commit the step. Use the message `Step <n>: <step title>`, for example `Step 1: Set up the project`.
+
 ### Step 1. Set up the project
 
 1. Run `git init` if necessary. Add a `.gitignore` for `node_modules/` and `_site/`.
