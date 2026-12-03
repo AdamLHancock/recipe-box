@@ -3,7 +3,12 @@ import { groupIngredients } from "./lib/ingredient-groups.js";
 export default function (eleventyConfig) {
   eleventyConfig.addFilter("groupIngredients", groupIngredients);
   eleventyConfig.addCollection("recipes", (api) => api.getFilteredByGlob("recipes/*.md"));
-  eleventyConfig.addPassthroughCopy({ "src/js": "js", "lib/search-filter.js": "js/search-filter.js" });
+  eleventyConfig.addPassthroughCopy({
+    "src/js": "js",
+    "src/css": "css",
+    "lib/search-filter.js": "js/search-filter.js",
+    "node_modules/@picocss/pico/css/pico.min.css": "css/pico.min.css",
+  });
 }
 
 export const config = {

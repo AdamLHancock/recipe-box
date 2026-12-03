@@ -1,0 +1,4 @@
+/* Small additions to Pico.css. Most visitors read the ingredients on a phone in the kitchen. */
+.ingredients li {
+  font-size: 1.25rem;
+}
