@@ -60,6 +60,16 @@ CAUTION: `npm run new` does not write over a file that exists. Use a new slug fo
 6. Replace the example values, steps and notes with your recipe.
 7. Select **Commit changes**.
 
+## Set up GitHub Pages (one time)
+
+Do this procedure before the first push to `main`.
+
+1. Open the repository on GitHub.
+2. Select **Settings**, then **Pages**.
+3. Set **Source** to **GitHub Actions**.
+
+NOTE: The workflow `.github/workflows/pages.yml` builds and deploys the site on each push to `main`. Without this setting, the deploy fails.
+
 ## Make sure that the site is updated
 
 1. Open the **Actions** tab on GitHub.
@@ -128,3 +138,4 @@ Units are free text. Use these units when they apply:
 | `scripts/new-recipe.js` | The `npm run new` command. |
 | `test/` | The tests for `npm test`. |
 | `eleventy.config.js` | Eleventy settings, with the `/recipe-box/` path prefix. |
+| `.github/workflows/pages.yml` | Tests, builds and deploys the site on each push to `main`. |
