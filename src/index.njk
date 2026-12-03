@@ -1,0 +1,15 @@
+---
+layout: base.njk
+permalink: /
+---
+<label for="search">Search by title or ingredient</label>
+<input type="search" id="search" autocomplete="off" data-index="{{ '/search.json' | url }}">
+
+<ul id="recipe-list">
+  {% for recipe in collections.recipes | sort(false, false, "data.title") %}
+  <li data-url="{{ recipe.url }}"><a href="{{ recipe.url | url }}">{{ recipe.data.title }}</a></li>
+  {% endfor %}
+</ul>
+<p id="no-results" hidden>No recipes match your search.</p>
+
+<script type="module" src="{{ '/js/search.js' | url }}"></script>

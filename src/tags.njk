@@ -5,7 +5,7 @@ permalink: /tags/
 ---
 <h1>Tags</h1>
 <ul>
-  {% for tag, recipes in collections | dictsort %}{% if tag != "all" %}
+  {% for tag, recipes in collections | dictsort %}{% if tag != "all" and tag != "recipes" %}
   <li><a href="{{ ('/tags/' ~ (tag | slugify) ~ '/') | url }}">{{ tag }}</a> ({{ recipes.length }})</li>
   {% endif %}{% endfor %}
 </ul>
