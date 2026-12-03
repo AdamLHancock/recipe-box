@@ -6,7 +6,7 @@
   <title>{% if title %}{{ title }} · {% endif %}Recipe Box</title>
 </head>
 <body>
-  <header class="container"><a href="{{ '/' | url }}">Recipe Box</a></header>
+  <header class="container"><a href="{{ '/' | url }}">Recipe Box</a> · <a href="{{ '/tags/' | url }}">Tags</a></header>
   <main class="container">
     {{ content | safe }}
   </main>
