@@ -42,8 +42,8 @@ The GitHub Actions build also runs the tests. If a test fails, the site does not
 1. Open a terminal in the repository folder.
 2. Type `npm run new -- <slug>`. For example, `npm run new -- leek-soup`.
 3. Open the new file `recipes/<slug>.md`.
-4. Fill in the fields. Delete the fields that you do not use.
-5. Write the steps and the notes below the front matter.
+4. Replace the example values with your recipe. Delete the fields that you do not use.
+5. Replace the example steps and notes below the front matter.
 6. Type `npm start` to see the site on your computer.
 7. Make sure that the recipe page is correct.
 8. Commit the file and push it to `main`.
@@ -57,7 +57,7 @@ CAUTION: `npm run new` does not write over a file that exists. Use a new slug fo
 3. Select **Add file**, then **Create new file**.
 4. Type the file name, for example `leek-soup.md`.
 5. Copy the recipe template below into the file.
-6. Fill in the fields, the steps and the notes.
+6. Replace the example values, steps and notes with your recipe.
 7. Select **Commit changes**.
 
 ## Make sure that the site is updated
@@ -71,7 +71,7 @@ NOTE: If the build fails, the live site does not change. It continues to show th
 
 ## Recipe template
 
-The file name sets the page address. For example, `leek-soup.md` gives `/recipes/leek-soup/`.
+The file name sets the page address. For example, `leek-soup.md` gives `/recipes/leek-soup/`. Use only lowercase letters, numbers and hyphens in the file name.
 
 ```markdown
 ---
@@ -105,7 +105,7 @@ Rules:
 
 ## Recommended tags
 
-Use lowercase for tags. Tags are free text. Use these tags when they apply:
+Use lowercase for tags. Tags are free text. Do not use the tag `recipes`, because the site uses this name. Use these tags when they apply:
 
 `breakfast`, `lunch`, `dinner`, `soup`, `salad`, `side`, `dessert`, `baking`, `bread`, `snack`, `drink`, `vegetarian`, `vegan`, `weeknight`, `freezer`, `holiday`
 
@@ -114,3 +114,17 @@ Use lowercase for tags. Tags are free text. Use these tags when they apply:
 Units are free text. Use these units when they apply:
 
 `tsp`, `tbsp`, `cup`, `ml`, `l`, `g`, `kg`, `oz`, `lb`, `pinch`, `clove`, `can`
+
+## Project files
+
+| Path | Job |
+| --- | --- |
+| `recipes/*.md` | One file for each recipe. The only data source. |
+| `lib/recipe-check.js` | Stops the build if a recipe has no title or no ingredients. |
+| `lib/ingredient-groups.js` | Converts the flat ingredient list into groups. |
+| `lib/search-filter.js` | Selects the recipes that match the search text. |
+| `src/` | Page templates, search script and CSS. |
+| `templates/recipe.md` | The recipe template. Keep it the same as the template in this README. |
+| `scripts/new-recipe.js` | The `npm run new` command. |
+| `test/` | The tests for `npm test`. |
+| `eleventy.config.js` | Eleventy settings, with the `/recipe-box/` path prefix. |
