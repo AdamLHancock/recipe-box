@@ -1,0 +1,30 @@
+---
+title: Turkey Sweet Potato Skillet
+ingredients:
+  - { group: Sweet Potatoes }
+  - { qty: "2", item: sweet potato, note: large }
+  - { item: olive oil }
+  - { item: diced onion }
+  - { item: diced garlic }
+  - { item: smoked paprika }
+  - { item: chili powder }
+  - { item: cayanne }
+  - { item: salt }
+  - { item: pepper }
+  - { item: cumin }
+  - { group: Turkey }
+  - { qty: "1", unit: lb, item: ground turkey }
+  - { item: onion, note: diced }
+  - { item: garlic, note: diced }
+  - { item: paprika }
+  - { item: cumin }
+  - { item: chili powder }
+  - { item: cayanne }
+  - { item: salt }
+  - { item: pepper }
+  - { item: green chilis, note: drain }
+  - { item: black beans, note: drain }
+  - { item: red enchilada sauce }
+  - { item: lime }
+  - { item: cheese }
+---
