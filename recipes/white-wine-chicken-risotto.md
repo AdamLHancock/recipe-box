@@ -1,0 +1,25 @@
+---
+title: White Wine Chicken Risotto
+ingredients:
+  - { group: Sauce }
+  - { qty: "1", unit: can, item: cream of chicken and herb }
+  - { item: Chicken and garlic herb chicken broth }
+  - { item: rosemary }
+  - { item: parmesean, note: freshly grated }
+  - { item: oregano }
+  - { item: white wine }
+  - { item: parsley }
+  - { item: italian seasoning }
+  - { item: onion powder }
+  - { item: oven roasted garlic, note: "(olive oil, sea salt, pepper, italian)" }
+  - { group: Chicken }
+  - { item: Avocado Oil }
+  - { item: Chicken Breast }
+  - { item: italian seasonings }
+  - { item: black pepper }
+  - { item: lemon }
+  - { item: garlic powder }
+  - { group: Rice }
+  - { item: Chicken and Herb Rice-a-Roni }
+  - { item: Chicken Broth }
+---

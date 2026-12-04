@@ -1,0 +1,23 @@
+---
+title: Roasted Chicken and Lemon Orzo
+ingredients:
+  - { qty: "1", item: chicken, note: 5-6 lbs }
+  - { qty: "2-3", item: leeks, note: whites only }
+  - { qty: "1 1/2 - 2", unit: cups, item: orzo }
+  - { qty: "2", item: carrots }
+  - { qty: "1/2", item: yellow onion }
+  - { item: lemon juice }
+  - { item: white wine }
+  - { item: chicken broth }
+  - { item: butter }
+  - { qty: "2-5", unit: cloves, item: garlic }
+  - { item: smoked paprika }
+  - { item: thyme }
+  - { item: rosemary }
+  - { item: salt }
+  - { item: pepper }
+  - { item: marjoram }
+  - { item: basil }
+  - { item: oregano }
+  - { item: parsley, note: fresh }
+---

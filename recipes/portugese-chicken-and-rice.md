@@ -1,0 +1,26 @@
+---
+title: Portugese Chicken and Rice
+ingredients:
+  - { group: Rice }
+  - { qty: "1", item: Green bell pepper, note: "3 bumps, 1 big or 2 small" }
+  - { qty: "1", unit: stick, item: linguica, note: diced in coins then quartered }
+  - { qty: "1/2", item: yellow onion, note: diced }
+  - { item: chicken broth }
+  - { qty: "1", unit: cup, item: rice }
+  - { qty: "1", unit: can, item: tomato sauce }
+  - { qty: "1", item: bay leaf }
+  - { qty: "1/4", unit: cup, item: white wine }
+  - { qty: "3", unit: cloves, item: garlic }
+  - { group: Chicken }
+  - { item: Chicken Thighs, note: without skins }
+  - { item: chili powder }
+  - { item: paprika }
+  - { item: oregano }
+  - { item: salt }
+  - { item: pepper }
+  - { item: cinnamon }
+  - { item: nutmeg }
+  - { item: basil }
+  - { item: parsley }
+  - { item: red pepper flakes }
+---
